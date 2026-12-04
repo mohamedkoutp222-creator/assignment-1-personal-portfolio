@@ -1,0 +1,179 @@
+.parent{
+background-color: aliceblue;
+}
+.div-1{
+    width: 80%;
+    background-color:rgb(30, 73, 120) ;
+    text-align: center;
+    color: white;
+    margin: auto;
+    margin-top:20px ;
+    padding: 10px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+}
+.span-1{
+    color:aqua;
+}
+button{
+    background-color: transparent;
+    color: white;
+    text-align: center;
+    padding:10px;
+    margin:7px;
+    border:0.5px gray solid;
+    border-radius: 15px;
+}
+.div-2{
+        width: 80%;
+    background-color:white ;
+    color:rgb(11, 53, 99) ;
+    margin: auto;
+    margin-top: 10px;
+    padding: 5px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+}
+.span-2{
+    color:rgb(49, 130, 218) ;
+}
+img{
+    width:120px;
+float: left;
+border: 1px rgb(49, 130, 218) solid;
+border-radius: 50%;
+margin:0 10px 30px 5px;
+padding: 1px;
+}
+.button-2{
+    color: white;
+    background-color:rgb(30, 73, 120) ;
+    border: 1px;
+    border-radius:5px ;
+}
+    
+.div-3{
+         width: 80%;
+    background-color:white ;
+    color:rgb(11, 53, 99) ;
+    margin: auto;
+    margin-top: 10px;
+    padding: 5px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+    
+}
+
+.HTML5{
+    background-color: aliceblue;
+    float: left;
+    border: 1px solid rgb(3,232,232);
+    border-radius: 5px;
+    padding:10px;
+    margin: 10px 5px 10px 30px;
+    
+}
+h3 span{
+    color:rgb(30, 73, 120) ;
+}
+.CSS3{
+        background-color: aliceblue;
+    float: left;
+    border: 1px solid rgb(3,232,232);
+    border-radius: 5px;
+    padding:10px;
+   margin: 10px 5px 10px 30px;
+    
+}
+.javaScript{
+        background-color: aliceblue;
+    float: left;
+    border: 1px solid rgb(3,232,232);
+    border-radius: 5px;
+    padding:10px;
+    margin: 10px 5px 10px 30px;
+   
+}
+.React{
+        background-color: aliceblue;
+    float: left;
+    border: 1px solid rgb(3,232,232);
+    border-radius: 10px;
+    padding:10px;
+    margin: 10px 5px 10px 30px;
+   
+}
+.clear{
+    clear: left;
+}
+.div-4{
+    width: 80%;
+    background-color:white ;
+    color:rgb(11, 53, 99) ;
+    margin: auto;
+    margin-top: 10px;
+    padding: 5px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+}
+.senior{
+    width: 80%;
+    background-color:aliceblue ;
+    margin: auto;
+    margin-top: 10px;
+    padding: 5px;
+    border-left:rgb(14, 14, 224)  solid;
+    border-radius: 10px 
+}
+h5{
+color: rgb(92, 164, 215);
+}
+.img-2{
+  width: 80px;
+  float: left;
+  border: 1px rgb(92, 164, 215) solid;
+  border-radius:7px;
+  margin:0 10px 30px 5px;
+  padding: 10px; 
+}
+.front{
+     width: 80%;
+    background-color:aliceblue ;
+    margin: auto;
+    margin-top: 10px;
+    padding: 5px;
+    border-left:rgb(14, 14, 224)  solid;
+    border-radius: 10px 
+}
+.img-3{
+    width: 80px;
+  float: left;
+  border: 1px rgb(92, 164, 215) solid;
+  border-radius:7px;
+  margin:0 10px 30px 5px;
+  padding: 10px; 
+}
+.div-5{
+      width: 80%;
+    background-color:rgb(30, 73, 120) ;
+    color: white;
+    margin: auto;
+    margin-top:20px ;
+    padding: 10px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+}
+.div-6{
+      width: 80%;
+    background-color:rgb(4, 4, 34) ;
+    text-align: center;
+    color: white;
+    margin: auto;
+    margin-top:20px ;
+    padding: 10px;
+    border: 5px transparent solid;
+    border-radius: 10px;
+}
+p span{
+    color: rgb(69, 69, 230);
+}
